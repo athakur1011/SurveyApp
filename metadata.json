@@ -1,0 +1,8 @@
+{
+  "name": "GovSurvey Pro",
+  "description": "A multi-tenant, offline-first mobile survey platform for government ministries with a powerful web form builder and participant-direct distribution.",
+  "requestFramePermissions": [
+    "geolocation",
+    "camera"
+  ]
+}
